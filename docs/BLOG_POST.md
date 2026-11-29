@@ -9,7 +9,7 @@ So for Kiroween I built **Qayta** ("again" in Uzbek): a Telegram bot and Mini Ap
 - Bot: https://t.me/AICiroPRobot
 - Mini App: https://sitemaster05.github.io/qayta/
 - Code: https://github.com/sitemaster05/qayta
-- Demo: https://youtu.be/fZ69Y1ZP4is
+- Demo: https://youtu.be/91x7MXL6R1k
 
 ## Specs before code
 

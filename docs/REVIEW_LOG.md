@@ -73,7 +73,7 @@ such monitors treat as a failure, so `run()` now serves its own small tornado ap
 
 ## 2026-11-21: live demo video
 Devpost asked for a demo that shows the project working on its device: the first video was built from screenshots.
-New video https://youtu.be/fZ69Y1ZP4is is a live screen recording of Telegram Desktop: /start and the language picker,
+New video https://youtu.be/91x7MXL6R1k is a live screen recording of Telegram Desktop: /start and the language picker,
 a photo of bottles answered by Gemini (PET Plastic #1, recyclable, preparation tips), then the Mini App map, prices and
 My impact. The submission's demo video URL now points to it.
 
@@ -81,3 +81,8 @@ My impact. The submission's demo video URL now points to it.
 Added three Kiro agent hooks in `.kiro/hooks/` (v2 JSON format): run the test suite when a `.py` file in `src/` or
 `tests/` is saved, run the i18n tests when a locale file is saved, and run `python -m qayta --check` when Mini App data
 changes. All use the project venv. Kiro's log on 25 Nov shows `hooks.reload.loaded {"read":3,"registered":3}`.
+
+## 2026-11-29: Kiro in the demo video
+Devpost's judging tips ask to show a spec, a hook or steering on screen. The demo now ends with a 21-second live
+recording of the Kiro IDE: the mini-app task list with completed tasks, the `.kiro/hooks` files and `tech.md`
+steering. New video: https://youtu.be/91x7MXL6R1k (1:52).
