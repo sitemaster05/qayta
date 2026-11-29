@@ -73,7 +73,7 @@ such monitors treat as a failure, so `run()` now serves its own small tornado ap
 
 ## 2026-11-21: live demo video
 Devpost asked for a demo that shows the project working on its device: the first video was built from screenshots.
-New video https://youtu.be/91x7MXL6R1k is a live screen recording of Telegram Desktop: /start and the language picker,
+New video https://youtu.be/fZ69Y1ZP4is is a live screen recording of Telegram Desktop: /start and the language picker,
 a photo of bottles answered by Gemini (PET Plastic #1, recyclable, preparation tips), then the Mini App map, prices and
 My impact. The submission's demo video URL now points to it.
 
